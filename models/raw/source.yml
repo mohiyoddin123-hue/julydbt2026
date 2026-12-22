@@ -1,0 +1,11 @@
+sources:
+  - name: mohi_source
+    schema: RAW_SCHEMA 
+    database: DBT_LABS
+    tables:
+      - name: cust #logical
+        identifier: customers #actual
+      - name: prod 
+        identifier: products
+      - name: order
+        identifier: orders
