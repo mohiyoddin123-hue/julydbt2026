@@ -1,0 +1,10 @@
+{{
+    config(
+        query_tag = 'DBT'
+    )
+}}
+
+select customer_id, first_name ||' '||last_name as full_name,email,phone as phone_number,gender,date_of_birth,city,state,country,
+registration_date, customer_status
+from snowflake_dbt_data.sf_schema.customers
+where city='Hyderabad'
